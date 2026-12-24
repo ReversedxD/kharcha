@@ -1,0 +1,13 @@
+local.properties
+.gradle/
+build/
+.kotlin/
+*.jks
+keystore.properties
+*.apk
+*.db
+*.backup
+*.pdf
+# Personal notes about the owner's cards, accounts and family
+PLAN.md
+.claude/

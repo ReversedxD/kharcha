@@ -1,0 +1,10 @@
+-keep class com.sun.mail.** { *; }
+-keep class javax.mail.** { *; }
+-keep class com.sun.activation.** { *; }
+-keep class javax.activation.** { *; }
+-dontwarn java.awt.**
+-dontwarn java.beans.**
+-dontwarn javax.security.**
+-dontwarn com.sun.mail.**
+-dontwarn com.gemalto.jp2.**
+-dontwarn org.bouncycastle.**
