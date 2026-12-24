@@ -4,6 +4,18 @@ A private expense tracker for Android (10 or newer). It logs payments by reading
 
 Everything stays on the phone. There is no server, account or analytics. The only connection the app makes is from the phone to Gmail, and only if you connect it.
 
+![Patterns: repeating payments, regulars and one-offs](drafts/patterns-light.png)
+
+![Your cards: bills and spending per card](drafts/by-card-light.png)
+
+*Everything in these pictures is made up.*
+
+## Feedback
+
+This is a personal project, still being built. Ideas for features, gaps and bugs are welcome: open an [issue](https://github.com/ReversedxD/kharcha/issues). [LATER.md](LATER.md) lists what is already planned.
+
+Please don't paste real bank messages into an issue, because issues are public. Change the names, numbers and amounts first.
+
 ## What it does
 
 - Reads bank texts, app notifications and bank emails, and merges alerts about the same payment into one. Cash is added by hand.
@@ -44,4 +56,4 @@ Names, numbers and amounts in the tests are made up.
 
 ## Credits
 
-Bricolage Grotesque and Figtree fonts, Lucide icons, JavaMail for Android and PdfBox-Android. The card pictures belong to the banks, so remove them before making this repository public.
+Bricolage Grotesque and Figtree fonts, Lucide icons, JavaMail for Android and PdfBox-Android. The card pictures and names belong to the banks and card companies. This is a non-commercial project and isn't connected to any of them.

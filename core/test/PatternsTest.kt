@@ -29,7 +29,7 @@ class PatternsTest {
 
     @Test fun payDayMovesAndExtraPaymentInOneMonth() {
         val days = listOf(4, 2, 3, 1, 3, 3, 4, 4, 3, 3).mapIndexed { i, d -> LocalDate.of(2026, i + 2, d) } + listOf(LocalDate.of(2026, 12, 8), LocalDate.of(2026, 12, 10))
-        val p = run(days.map { e(it, 300, "Maid (laundry)") })
+        val p = run(days.map { e(it, 300, "Ironing") })
         assertEquals(12, p.repeating.single().entries.size)
     }
 

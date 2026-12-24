@@ -33,7 +33,7 @@ object CardBook {
     private val IST = ZoneId.of("Asia/Kolkata")
     /**
      * Everything charged in the billing month, less what came back. Payments reach an HDFC bill until about 25 days before
-     * it is due: checked against five real bills, that came within 0 to 11%, with one 32% off. So it is only a guide.
+     * it is due. This is only a guide: a real figure from the bank always replaces it.
      */
     private fun estimate(b: Bill, others: List<Bill>, pool: List<Entry>): Bill {
         fun Long.day() = Instant.ofEpochMilli(this).atZone(IST).toLocalDate()
